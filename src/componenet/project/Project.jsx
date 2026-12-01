@@ -1,5 +1,6 @@
-import React from 'react'
+
 import { FaExternalLinkAlt, FaGithub, FaGlobe } from "react-icons/fa";
+import imgpng from "../../assets/image.png"
 export const Project = () => {
   return (
     <div>
@@ -37,7 +38,7 @@ export const Project = () => {
           <div className="group bg-white/75 [[data-theme=dark]_&]:bg-slate-900/75 backdrop-blur-lg border border-slate-200/80 [[data-theme=dark]_&]:border-slate-800/90 rounded-2xl overflow-hidden shadow-[0_4px_20px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_30px_rgba(37,99,235,0.12)] hover:-translate-y-1 transition-all duration-300 flex flex-col">
             <div className="relative w-full h-52 overflow-hidden bg-slate-100 [[data-theme=dark]_&]:bg-slate-800">
               <img
-                src=""
+                src={imgpng }
                 alt="Web Application Dashboard"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500"
               />

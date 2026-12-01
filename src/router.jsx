@@ -4,6 +4,7 @@ import { Home } from "./componenet/Home/Home";
 import { Project } from "./componenet/project/Project";
 import { About } from "./componenet/Aboutme/About";
 import { Contact } from "./componenet/Contact/Contact";
+import { ErrorPage } from "./ErrorPage";
 
 export   const router = createBrowserRouter([
   {
@@ -24,7 +25,11 @@ export   const router = createBrowserRouter([
      }, {
         path:'/contact',
         element:<Contact/>
-     }, 
-    ]
+     },
+     {
+      path:"*",
+      element:<ErrorPage/>
+     } 
+    ],
   },
 ]);

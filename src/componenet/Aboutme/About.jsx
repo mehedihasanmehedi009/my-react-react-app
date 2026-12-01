@@ -9,7 +9,7 @@ import {
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import profileImg from "../../assets/Professional Portrait Cutout.png";
-import resumePdf from "../../assets/Md Mehedi Hasan - Resume (1).pdf"
+import resumePdf from "../../assets/Md_Mehedi_Hasan_Resume_Updated_Portfolio.pdf"
 export const About = () => {
   const cardClass =
     "bg-white/75 [[data-theme=dark]_&]:bg-slate-900/75 backdrop-blur-lg rounded-2xl border border-slate-200/80 [[data-theme=dark]_&]:border-slate-800/90 shadow-[0_4px_20px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_30px_rgba(37,99,235,0.12)] p-6 transition-all duration-300";

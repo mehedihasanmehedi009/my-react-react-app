@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink } from "react-router";
-import resumePdf  from "../../assets/Md Mehedi Hasan - Resume (1).pdf"
+import resumePdf  from "../../assets/Md_Mehedi_Hasan_Resume_Updated_Portfolio.pdf"
 export const Heder = () => {
   const [theme, setTheme] = useState(localStorage.getItem("theme") || "light");
 
