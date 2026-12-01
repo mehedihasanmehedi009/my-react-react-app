@@ -1,16 +1,60 @@
-# React + Vite
+ # 💻 Md Mehedi Hasan — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal developer portfolio! This website showcases my skills, projects, experience, and journey as a web developer.
 
-Currently, two official plugins are available:
+## 🌐 Live Portfolio
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 https://shimmering-taiyaki-cc2738.netlify.app
 
-## React Compiler
+## 👨‍💻 About Me
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I am a passionate web developer who loves building modern, responsive, and user-friendly websites. I enjoy learning new technologies, solving problems, and turning ideas into real-world web applications.
 
-## Expanding the ESLint configuration
+## 🚀 Skills
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React.js
+- Tailwind CSS
+- DaisyUI
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+
+### Tools
+- Git & GitHub
+- VS Code
+- Netlify
+- Vercel
+
+## 📂 Featured Projects
+
+I have worked on projects using React, JavaScript, Tailwind CSS, and modern web development tools.
+
+Explore my portfolio to see my projects, their features, and live demos.
+
+## ✨ Portfolio Features
+
+- Responsive design
+- Modern UI
+- About Me section
+- Skills showcase
+- Projects showcase
+- Contact section
+- Social media links
+- Downloadable resume
+
+## 📬 Contact Me
+
+- **Portfolio:** https://shimmering-taiyaki-cc2738.netlify.app
+- **GitHub:** https://github.com/mehedihasanmehedi009
+
+Feel free to connect with me for collaboration, opportunities, or feedback.
+
+---
+
+⭐ Thanks for visiting my portfolio!
